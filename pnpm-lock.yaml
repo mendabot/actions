@@ -10,10 +10,10 @@ importers:
     devDependencies:
       '@mendabot/prettier-config':
         specifier: ^0.0.2
-        version: 0.0.2(prettier@3.9.6)
+        version: 0.0.2(prettier@3.10.1)
       prettier:
-        specifier: ^3.9.6
-        version: 3.9.6
+        specifier: ^3.10.1
+        version: 3.10.1
 
 packages:
 
@@ -22,15 +22,15 @@ packages:
     peerDependencies:
       prettier: '>=3'
 
-  prettier@3.9.6:
-    resolution: {integrity: sha512-OpN0zzVdiaiAhxpuuj5efpIS4sY9j7bY6uR5mnj5yPzGkdkjNKSJeUThPb60Jw29QuAZgA4o+/iB49kFiaBX6g==}
+  prettier@3.10.1:
+    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
     engines: {node: '>=14'}
     hasBin: true
 
 snapshots:
 
-  '@mendabot/prettier-config@0.0.2(prettier@3.9.6)':
+  '@mendabot/prettier-config@0.0.2(prettier@3.10.1)':
     dependencies:
-      prettier: 3.9.6
+      prettier: 3.10.1
 
-  prettier@3.9.6: {}
+  prettier@3.10.1: {}
